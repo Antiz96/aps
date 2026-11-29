@@ -138,7 +138,7 @@ pub fn print_manual() -> anyhow::Result<()> {
 
     // Subcommands section
     // Manually re-written because the default renderer references subcommands as separate man pages
-    // (e.g. "cmd-subcommand(1)"),  while those man pages do not exist for this project
+    // (e.g. "cmd-subcommand(1)"), while those man pages do not exist for this project
     //
     // Iterate through each subcommand and reformat its name as "cmd subcommand" instead
     roff.control("SH", ["SUBCOMMANDS"]);
