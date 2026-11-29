@@ -14,14 +14,14 @@ fn main() {
     // Parse arguments
     let args = args::Args::parse();
 
-    // Generate shell completions if the --completion arg is passed
-    if let Some(shell) = args.completion {
+    // Generate shell completions if the `completion` subcommand is passed
+    if let Some(args::Commands::Completion { shell }) = args.command {
         args::print_completions(shell, &mut args::Args::command());
         return;
     }
 
-    // Generate the man page if the --manual arg is passed
-    if args.manual {
+    // Generate the man page if the `manual` subcommand is passed
+    if let Some(args::Commands::Manual) = args.command {
         args::print_manual().unwrap_or_else(|error| {
             eprintln!("Error: {error:?}");
             process::exit(99);
