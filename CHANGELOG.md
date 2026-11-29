@@ -2,6 +2,12 @@
 
 All notable changes to this project will be documented in this file.
 
+## [v1.3.7](https://github.com/Antiz96/aps/releases/tag/v1.3.7) - 2026-11-29
+
+### Miscellaneous
+
+- *(cli)* Use subcommands for completion and manual ([#50](https://github.com/Antiz96/aps/pull/50)) - ([a539ffd](https://github.com/Antiz96/aps/commit/a539ffd09ee098456c06cb823be097d9b6b2e24b)) by @Antiz96
+
 ## [v1.3.6](https://github.com/Antiz96/aps/releases/tag/v1.3.6) - 2026-11-29
 
 ### Miscellaneous

@@ -1,5 +1,5 @@
 [container]
-image = "docker.io/archlinux/archlinux@sha256:e7bf114051509ad3685782e27382fddf9d05f30777b8b882ff1a139aa337ad74"
+image = "docker.io/archlinux/archlinux@sha256:b7a32ec7d45aec1ff470ab93f5f8d886de774e718a452957fbb99a457cc9178c"
 
 [[package]]
 name = "compiler-rt"
@@ -153,3 +153,11 @@ system = "archlinux"
 url = "https://archive.archlinux.org/packages/r/rust-musl/rust-musl-1:1.100.0-1-x86_64.pkg.tar.zst"
 sha256 = "42cd5365fab7b72fe9c7bbe63ee77bee084ab7df8fc4b2b081850cce43acc6e9"
 signature = "iHUEABYKAB0WIQSDvIiJNRtd67toQW64rAhgDxCM3wUCavYcTQAKCRC4rAhgDxCM3y2TAP9CpZj7eLHyh/DC6y5usRTIKCQpxm8uoG5NqonrnLXUIAD7BKaJYNG4b+kelBgo5DqkuxN9rZrbHrmEcw3De9LYxQQ="
+
+[[package]]
+name = "shadow"
+version = "4.20.4.arch1-1"
+system = "archlinux"
+url = "https://archive.archlinux.org/packages/s/shadow/shadow-4.20.4.arch1-1-x86_64.pkg.tar.zst"
+sha256 = "2825d6c16518be046d461a651deee36ab895c683359a9dacc5dd1507714ddd4e"
+signature = "iHUEABYKAB0WIQRizHP4hOUpV7L92IObeih9mi7GCAUCaws9wgAKCRCbeih9mi7GCK/zAQCiv3qquwF1J9780BiD7x3iBlnoIo6fJq7sS098tiLbDAEAu3H079bkhqV2EXOfmNEb5V8yvX0pE64X/7UcmY7+ewo="
