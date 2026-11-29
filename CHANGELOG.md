@@ -2,6 +2,19 @@
 
 All notable changes to this project will be documented in this file.
 
+## [v1.3.6](https://github.com/Antiz96/aps/releases/tag/v1.3.6) - 2026-11-29
+
+### Miscellaneous
+
+- *(cli)* General refactoring ([#49](https://github.com/Antiz96/aps/pull/49)) - ([63eca38](https://github.com/Antiz96/aps/commit/63eca38434eb80726266502abb1f0570639dbe1a)) by @Antiz96
+- *(deps)* Update Rust crate clap to 4.6.10 ([#48](https://github.com/Antiz96/aps/pull/48)) - ([0237d8a](https://github.com/Antiz96/aps/commit/0237d8aecea0a263ef5daf5e0e5045db19a9a7d0)) by @renovate[bot]
+- *(deps)* Update Rust crate anyhow to 1.0.105 ([#47](https://github.com/Antiz96/aps/pull/47)) - ([ae42262](https://github.com/Antiz96/aps/commit/ae4226280161f68c54b2161db90062331297ca64)) by @renovate[bot]
+- *(deps)* Lock file maintenance ([#46](https://github.com/Antiz96/aps/pull/46)) - ([cb4cb4f](https://github.com/Antiz96/aps/commit/cb4cb4f4e10ca687cb789f58f9adcd5d0bb34857)) by @renovate[bot]
+- *(deps)* Update Rust crate gix to 0.91.0 ([#45](https://github.com/Antiz96/aps/pull/45)) - ([69f7efe](https://github.com/Antiz96/aps/commit/69f7efe7b9951751bebea156c92d389addbefa72)) by @renovate[bot]
+- *(deps)* Update Rust crate clap to 4.6.9 ([#44](https://github.com/Antiz96/aps/pull/44)) - ([002e5d1](https://github.com/Antiz96/aps/commit/002e5d17ace206d73126c4d9b098842789d51f7e)) by @renovate[bot]
+- *(deps)* Update Rust crate regex to 1.13.2 ([#43](https://github.com/Antiz96/aps/pull/43)) - ([c983b79](https://github.com/Antiz96/aps/commit/c983b79db958b1e65723ab273a72c3d619fb8dc6)) by @renovate[bot]
+- *(deps)* Update Rust crate clap to 4.6.8 ([#42](https://github.com/Antiz96/aps/pull/42)) - ([78735fe](https://github.com/Antiz96/aps/commit/78735fe0f2d90676f6d8455a7d559e98919b198d)) by @renovate[bot]
+
 ## [v1.3.5](https://github.com/Antiz96/aps/releases/tag/v1.3.5) - 2026-11-15
 
 ### Fixes
